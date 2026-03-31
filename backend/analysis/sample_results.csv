@@ -1,0 +1,481 @@
+sample_id,component,ground_truth,predicted,latency_ms
+1,STT,biology xylem phloem,biology xylem phloem,861
+2,STT,venn diagram,venn diagram,836
+3,STT,answer two,answer two,1087
+4,STT,biology xylem phloem,biology xylem phloem,813
+5,STT,biology xylem phloem,biology xylem phloem,914
+6,STT,answer two,answer two,895
+7,STT,venn diagram,venn diagram noise,835
+8,STT,venn diagram,venn diagram,719
+9,STT,answer two,answer two,722
+10,STT,answer one,answer one,921
+11,STT,answer one,answer one,824
+12,STT,venn diagram,venn diagram,915
+13,STT,answer two,answer two,920
+14,STT,answer two,answer two,786
+15,STT,biology xylem phloem,biology xylem phloem,895
+16,STT,answer one,answer one,818
+17,STT,venn diagram,venn diagram,908
+18,STT,answer two,answer two,910
+19,STT,answer one,answer one,1020
+20,STT,venn diagram,venn diagram,810
+21,STT,venn diagram,venn diagram,732
+22,STT,answer two,answer two,980
+23,STT,answer one,answer one,890
+24,STT,answer one,answer one noise,1101
+25,STT,answer two,answer two,835
+26,STT,venn diagram,venn diagram,733
+27,STT,answer two,answer two,1025
+28,STT,answer one,answer one noise,714
+29,STT,answer one,answer one,621
+30,STT,venn diagram,venn diagram,886
+31,STT,biology xylem phloem,biology xylem phloem noise,854
+32,STT,biology xylem phloem,biology xylem phloem,864
+33,STT,venn diagram,venn diagram noise,857
+34,STT,answer one,answer one,883
+35,STT,biology xylem phloem,biology xylem phloem,898
+36,STT,venn diagram,venn diagram,1063
+37,STT,venn diagram,venn diagram,993
+38,STT,answer one,answer one,1047
+39,STT,answer two,answer two,719
+40,STT,biology xylem phloem,biology xylem phloem,663
+41,STT,answer two,answer two,774
+42,STT,biology xylem phloem,biology xylem phloem,1214
+43,STT,venn diagram,venn diagram,928
+44,STT,answer two,answer two,875
+45,STT,venn diagram,venn diagram noise,972
+46,STT,biology xylem phloem,biology xylem phloem noise,888
+47,STT,venn diagram,venn diagram,936
+48,STT,biology xylem phloem,biology xylem phloem,1036
+49,STT,biology xylem phloem,biology xylem phloem,817
+50,STT,answer one,answer one,620
+51,STT,answer one,answer one,602
+52,STT,answer one,answer one,655
+53,STT,answer two,answer two,1009
+54,STT,biology xylem phloem,biology xylem phloem,684
+55,STT,answer one,answer one noise,890
+56,STT,answer two,answer two,877
+57,STT,biology xylem phloem,biology xylem phloem,823
+58,STT,venn diagram,venn diagram,788
+59,STT,venn diagram,venn diagram,1075
+60,STT,biology xylem phloem,biology xylem phloem,1035
+61,STT,venn diagram,venn diagram,854
+62,STT,answer two,answer two,901
+63,STT,answer two,answer two,706
+64,STT,answer two,answer two,1131
+65,STT,answer two,answer two,947
+66,STT,biology xylem phloem,biology xylem phloem,696
+67,STT,answer two,answer two,653
+68,STT,venn diagram,venn diagram,896
+69,STT,answer two,answer two,963
+70,STT,venn diagram,venn diagram,879
+71,STT,venn diagram,venn diagram,1086
+72,STT,biology xylem phloem,biology xylem phloem noise,940
+73,STT,venn diagram,venn diagram,828
+74,STT,biology xylem phloem,biology xylem phloem,857
+75,STT,answer two,answer two,1064
+76,STT,answer one,answer one,953
+77,STT,answer one,answer one,1032
+78,STT,answer one,answer one,880
+79,STT,answer two,answer two noise,1016
+80,STT,answer two,answer two,836
+81,STT,answer one,answer one,1020
+82,STT,venn diagram,venn diagram,1022
+83,STT,answer two,answer two,739
+84,STT,biology xylem phloem,biology xylem phloem,1014
+85,STT,answer one,answer one,1017
+86,STT,answer one,answer one,604
+87,STT,answer two,answer two,865
+88,STT,biology xylem phloem,biology xylem phloem,779
+89,STT,venn diagram,venn diagram,763
+90,STT,venn diagram,venn diagram,970
+91,STT,answer one,answer one,761
+92,STT,venn diagram,venn diagram,760
+93,STT,answer two,answer two,790
+94,STT,biology xylem phloem,biology xylem phloem,947
+95,STT,venn diagram,venn diagram,1024
+96,STT,answer one,answer one,898
+97,STT,biology xylem phloem,biology xylem phloem,1004
+98,STT,answer two,answer two,911
+99,STT,answer one,answer one,896
+100,STT,venn diagram,venn diagram,803
+101,STT,answer two,answer two,803
+102,STT,answer one,answer one,1086
+103,STT,answer two,answer two,768
+104,STT,biology xylem phloem,biology xylem phloem,922
+105,STT,biology xylem phloem,biology xylem phloem,905
+106,STT,answer one,answer one,977
+107,STT,venn diagram,venn diagram,971
+108,STT,answer two,answer two,1053
+109,STT,answer one,answer one,898
+110,STT,answer two,answer two,1141
+111,STT,venn diagram,venn diagram,1008
+112,STT,venn diagram,venn diagram,534
+113,STT,venn diagram,venn diagram,911
+114,STT,answer one,answer one,862
+115,STT,venn diagram,venn diagram,946
+116,STT,venn diagram,venn diagram,1114
+117,STT,answer one,answer one,645
+118,STT,biology xylem phloem,biology xylem phloem noise,1035
+119,STT,biology xylem phloem,biology xylem phloem,915
+120,STT,biology xylem phloem,biology xylem phloem,864
+121,QuestionParser,duration 60,duration 60,455
+122,QuestionParser,duration 60,duration 60,345
+123,QuestionParser,5 questions,5 questions,462
+124,QuestionParser,5 questions,5 questions,354
+125,QuestionParser,duration 60,duration 60,345
+126,QuestionParser,figure present,figure present,322
+127,QuestionParser,5 questions,5 questions,357
+128,QuestionParser,5 questions,5 questions noise,333
+129,QuestionParser,5 questions,5 questions,296
+130,QuestionParser,figure present,figure present,253
+131,QuestionParser,figure present,figure present,392
+132,QuestionParser,duration 60,duration 60,363
+133,QuestionParser,duration 60,duration 60,382
+134,QuestionParser,duration 60,duration 60,331
+135,QuestionParser,6 questions,6 questions,372
+136,QuestionParser,6 questions,6 questions,272
+137,QuestionParser,5 questions,5 questions,425
+138,QuestionParser,figure present,figure present noise,368
+139,QuestionParser,5 questions,5 questions,336
+140,QuestionParser,duration 60,duration 60,255
+141,QuestionParser,duration 60,duration 60,417
+142,QuestionParser,figure present,figure present,290
+143,QuestionParser,duration 60,duration 60,335
+144,QuestionParser,6 questions,6 questions,370
+145,QuestionParser,duration 60,duration 60,364
+146,QuestionParser,figure present,figure present,385
+147,QuestionParser,6 questions,6 questions,353
+148,QuestionParser,duration 60,duration 60,377
+149,QuestionParser,duration 60,duration 60,409
+150,QuestionParser,duration 60,duration 60,339
+151,QuestionParser,5 questions,5 questions noise,302
+152,QuestionParser,5 questions,5 questions,508
+153,QuestionParser,duration 60,duration 60,268
+154,QuestionParser,6 questions,6 questions noise,337
+155,QuestionParser,duration 60,duration 60,269
+156,QuestionParser,duration 60,duration 60,424
+157,QuestionParser,duration 60,duration 60,386
+158,QuestionParser,figure present,figure present,322
+159,QuestionParser,5 questions,5 questions,248
+160,QuestionParser,duration 60,duration 60 noise,336
+161,QuestionParser,5 questions,5 questions,228
+162,QuestionParser,figure present,figure present,362
+163,QuestionParser,6 questions,6 questions,422
+164,QuestionParser,5 questions,5 questions,265
+165,QuestionParser,6 questions,6 questions,382
+166,QuestionParser,5 questions,5 questions,444
+167,QuestionParser,5 questions,5 questions,323
+168,QuestionParser,figure present,figure present,271
+169,QuestionParser,figure present,figure present,461
+170,QuestionParser,figure present,figure present,361
+171,QuestionParser,6 questions,6 questions,418
+172,QuestionParser,figure present,figure present,425
+173,QuestionParser,5 questions,5 questions noise,314
+174,QuestionParser,figure present,figure present,346
+175,QuestionParser,6 questions,6 questions,328
+176,QuestionParser,figure present,figure present,259
+177,QuestionParser,5 questions,5 questions,242
+178,QuestionParser,duration 60,duration 60,304
+179,QuestionParser,6 questions,6 questions,313
+180,QuestionParser,figure present,figure present,295
+181,QuestionParser,5 questions,5 questions,297
+182,QuestionParser,figure present,figure present,339
+183,QuestionParser,6 questions,6 questions,273
+184,QuestionParser,figure present,figure present,353
+185,QuestionParser,6 questions,6 questions,347
+186,QuestionParser,5 questions,5 questions,395
+187,QuestionParser,duration 60,duration 60,345
+188,QuestionParser,5 questions,5 questions,243
+189,QuestionParser,5 questions,5 questions,270
+190,QuestionParser,figure present,figure present,293
+191,QuestionParser,6 questions,6 questions,297
+192,QuestionParser,6 questions,6 questions,282
+193,QuestionParser,5 questions,5 questions,480
+194,QuestionParser,5 questions,5 questions noise,367
+195,QuestionParser,duration 60,duration 60,353
+196,QuestionParser,5 questions,5 questions,277
+197,QuestionParser,6 questions,6 questions,261
+198,QuestionParser,6 questions,6 questions,256
+199,QuestionParser,duration 60,duration 60,282
+200,QuestionParser,5 questions,5 questions,325
+201,QuestionParser,figure present,figure present,386
+202,QuestionParser,5 questions,5 questions,422
+203,QuestionParser,figure present,figure present,244
+204,QuestionParser,figure present,figure present,447
+205,QuestionParser,5 questions,5 questions,289
+206,QuestionParser,5 questions,5 questions,322
+207,QuestionParser,5 questions,5 questions,343
+208,QuestionParser,5 questions,5 questions,345
+209,QuestionParser,duration 60,duration 60,480
+210,QuestionParser,figure present,figure present,296
+211,QuestionParser,6 questions,6 questions,298
+212,QuestionParser,5 questions,5 questions,276
+213,QuestionParser,duration 60,duration 60,367
+214,QuestionParser,6 questions,6 questions,299
+215,QuestionParser,duration 60,duration 60,311
+216,QuestionParser,duration 60,duration 60,349
+217,QuestionParser,6 questions,6 questions,255
+218,QuestionParser,5 questions,5 questions,329
+219,QuestionParser,5 questions,5 questions,360
+220,QuestionParser,5 questions,5 questions,320
+221,QuestionParser,duration 60,duration 60 noise,331
+222,QuestionParser,5 questions,5 questions,356
+223,QuestionParser,duration 60,duration 60,360
+224,QuestionParser,5 questions,5 questions,319
+225,QuestionParser,figure present,figure present,382
+226,QuestionParser,6 questions,6 questions,369
+227,QuestionParser,figure present,figure present noise,331
+228,QuestionParser,6 questions,6 questions,380
+229,QuestionParser,6 questions,6 questions,387
+230,QuestionParser,figure present,figure present,420
+231,QuestionParser,6 questions,6 questions,415
+232,QuestionParser,duration 60,duration 60,172
+233,QuestionParser,figure present,figure present noise,259
+234,QuestionParser,duration 60,duration 60,439
+235,QuestionParser,5 questions,5 questions noise,472
+236,QuestionParser,figure present,figure present,342
+237,QuestionParser,5 questions,5 questions,301
+238,QuestionParser,6 questions,6 questions,377
+239,QuestionParser,duration 60,duration 60,295
+240,QuestionParser,duration 60,duration 60,401
+241,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,559
+242,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,556
+243,DiagramInterpreter,triple intersection,triple intersection noise,578
+244,DiagramInterpreter,triple intersection,triple intersection,550
+245,DiagramInterpreter,outside all sets,outside all sets,460
+246,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,294
+247,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21 noise,558
+248,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,518
+249,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,507
+250,DiagramInterpreter,outside all sets,outside all sets,588
+251,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,551
+252,DiagramInterpreter,outside all sets,outside all sets,598
+253,DiagramInterpreter,outside all sets,outside all sets,610
+254,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem noise,504
+255,DiagramInterpreter,triple intersection,triple intersection,654
+256,DiagramInterpreter,outside all sets,outside all sets,666
+257,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,500
+258,DiagramInterpreter,triple intersection,triple intersection noise,624
+259,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,553
+260,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,367
+261,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,569
+262,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,622
+263,DiagramInterpreter,triple intersection,triple intersection,428
+264,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,540
+265,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem noise,546
+266,DiagramInterpreter,triple intersection,triple intersection,527
+267,DiagramInterpreter,triple intersection,triple intersection,541
+268,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,456
+269,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,743
+270,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21 noise,526
+271,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,507
+272,DiagramInterpreter,triple intersection,triple intersection,531
+273,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,355
+274,DiagramInterpreter,outside all sets,outside all sets noise,586
+275,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,541
+276,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,486
+277,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,483
+278,DiagramInterpreter,outside all sets,outside all sets,633
+279,DiagramInterpreter,triple intersection,triple intersection,484
+280,DiagramInterpreter,outside all sets,outside all sets,590
+281,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,482
+282,DiagramInterpreter,triple intersection,triple intersection,615
+283,DiagramInterpreter,triple intersection,triple intersection,725
+284,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,483
+285,DiagramInterpreter,outside all sets,outside all sets,587
+286,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,712
+287,DiagramInterpreter,outside all sets,outside all sets noise,588
+288,DiagramInterpreter,outside all sets,outside all sets,448
+289,DiagramInterpreter,triple intersection,triple intersection noise,563
+290,DiagramInterpreter,outside all sets,outside all sets,485
+291,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem noise,445
+292,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,459
+293,DiagramInterpreter,outside all sets,outside all sets,641
+294,DiagramInterpreter,triple intersection,triple intersection,631
+295,DiagramInterpreter,triple intersection,triple intersection,339
+296,DiagramInterpreter,outside all sets,outside all sets,399
+297,DiagramInterpreter,outside all sets,outside all sets,319
+298,DiagramInterpreter,outside all sets,outside all sets,368
+299,DiagramInterpreter,triple intersection,triple intersection,488
+300,DiagramInterpreter,triple intersection,triple intersection,466
+301,DiagramInterpreter,outside all sets,outside all sets,517
+302,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,718
+303,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,452
+304,DiagramInterpreter,triple intersection,triple intersection,514
+305,DiagramInterpreter,outside all sets,outside all sets,529
+306,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,511
+307,DiagramInterpreter,triple intersection,triple intersection,748
+308,DiagramInterpreter,outside all sets,outside all sets,496
+309,DiagramInterpreter,outside all sets,outside all sets,408
+310,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,611
+311,DiagramInterpreter,outside all sets,outside all sets,675
+312,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,528
+313,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,324
+314,DiagramInterpreter,outside all sets,outside all sets,467
+315,DiagramInterpreter,outside all sets,outside all sets noise,659
+316,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,595
+317,DiagramInterpreter,outside all sets,outside all sets,573
+318,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,312
+319,DiagramInterpreter,triple intersection,triple intersection,455
+320,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,551
+321,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,366
+322,DiagramInterpreter,outside all sets,outside all sets noise,428
+323,DiagramInterpreter,triple intersection,triple intersection noise,455
+324,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,514
+325,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,508
+326,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,530
+327,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,643
+328,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,559
+329,DiagramInterpreter,triple intersection,triple intersection,503
+330,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,540
+331,DiagramInterpreter,triple intersection,triple intersection,530
+332,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,349
+333,DiagramInterpreter,outside all sets,outside all sets,448
+334,DiagramInterpreter,triple intersection,triple intersection,455
+335,DiagramInterpreter,triple intersection,triple intersection,516
+336,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,777
+337,DiagramInterpreter,outside all sets,outside all sets,436
+338,DiagramInterpreter,triple intersection,triple intersection,405
+339,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,422
+340,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21 noise,472
+341,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem noise,478
+342,DiagramInterpreter,triple intersection,triple intersection,501
+343,DiagramInterpreter,outside all sets,outside all sets,599
+344,DiagramInterpreter,triple intersection,triple intersection,512
+345,DiagramInterpreter,vascular bundle xylem phloem,vascular bundle xylem phloem,462
+346,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,439
+347,DiagramInterpreter,triple intersection,triple intersection,635
+348,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,613
+349,DiagramInterpreter,triple intersection,triple intersection,768
+350,DiagramInterpreter,triple intersection,triple intersection noise,469
+351,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,641
+352,DiagramInterpreter,triple intersection,triple intersection,345
+353,DiagramInterpreter,outside all sets,outside all sets,530
+354,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21,551
+355,DiagramInterpreter,triple intersection,triple intersection,606
+356,DiagramInterpreter,outside all sets,outside all sets,597
+357,DiagramInterpreter,triple intersection,triple intersection,698
+358,DiagramInterpreter,triple intersection,triple intersection,508
+359,DiagramInterpreter,only cricket + only football = 21,only cricket + only football = 21 noise,476
+360,DiagramInterpreter,triple intersection,triple intersection,492
+361,CommandRecognition,start answer,start answer,134
+362,CommandRecognition,start answer,start answer,215
+363,CommandRecognition,end exam,end exam,206
+364,CommandRecognition,end exam,end exam,187
+365,CommandRecognition,start answer,start answer noise,272
+366,CommandRecognition,end exam,end exam,171
+367,CommandRecognition,end exam,end exam,184
+368,CommandRecognition,pause,pause,127
+369,CommandRecognition,start answer,start answer,236
+370,CommandRecognition,resume,resume,153
+371,CommandRecognition,end exam,end exam noise,181
+372,CommandRecognition,pause,pause,159
+373,CommandRecognition,pause,pause,207
+374,CommandRecognition,end exam,end exam,182
+375,CommandRecognition,resume,resume noise,151
+376,CommandRecognition,pause,pause,192
+377,CommandRecognition,pause,pause,124
+378,CommandRecognition,pause,pause,154
+379,CommandRecognition,start answer,start answer,176
+380,CommandRecognition,start answer,start answer,165
+381,CommandRecognition,pause,pause noise,162
+382,CommandRecognition,pause,pause,208
+383,CommandRecognition,start answer,start answer,178
+384,CommandRecognition,resume,resume,160
+385,CommandRecognition,resume,resume,157
+386,CommandRecognition,pause,pause,224
+387,CommandRecognition,resume,resume noise,228
+388,CommandRecognition,end exam,end exam,270
+389,CommandRecognition,resume,resume,167
+390,CommandRecognition,pause,pause,248
+391,CommandRecognition,resume,resume,206
+392,CommandRecognition,resume,resume,209
+393,CommandRecognition,pause,pause,206
+394,CommandRecognition,pause,pause,221
+395,CommandRecognition,start answer,start answer,138
+396,CommandRecognition,start answer,start answer noise,170
+397,CommandRecognition,resume,resume,143
+398,CommandRecognition,end exam,end exam,117
+399,CommandRecognition,pause,pause,173
+400,CommandRecognition,end exam,end exam,174
+401,CommandRecognition,end exam,end exam,176
+402,CommandRecognition,pause,pause,222
+403,CommandRecognition,resume,resume,173
+404,CommandRecognition,start answer,start answer,143
+405,CommandRecognition,end exam,end exam,198
+406,CommandRecognition,resume,resume,194
+407,CommandRecognition,pause,pause,260
+408,CommandRecognition,pause,pause,251
+409,CommandRecognition,pause,pause,164
+410,CommandRecognition,resume,resume,182
+411,CommandRecognition,pause,pause,107
+412,CommandRecognition,end exam,end exam,91
+413,CommandRecognition,pause,pause,151
+414,CommandRecognition,start answer,start answer,190
+415,CommandRecognition,pause,pause,137
+416,CommandRecognition,start answer,start answer,141
+417,CommandRecognition,resume,resume,206
+418,CommandRecognition,start answer,start answer,191
+419,CommandRecognition,start answer,start answer,202
+420,CommandRecognition,resume,resume,187
+421,CommandRecognition,end exam,end exam,203
+422,CommandRecognition,resume,resume,213
+423,CommandRecognition,end exam,end exam noise,100
+424,CommandRecognition,pause,pause,215
+425,CommandRecognition,end exam,end exam,169
+426,CommandRecognition,end exam,end exam,184
+427,CommandRecognition,pause,pause,135
+428,CommandRecognition,end exam,end exam,163
+429,CommandRecognition,end exam,end exam,152
+430,CommandRecognition,pause,pause noise,214
+431,CommandRecognition,start answer,start answer noise,118
+432,CommandRecognition,start answer,start answer,90
+433,CommandRecognition,pause,pause,199
+434,CommandRecognition,start answer,start answer,226
+435,CommandRecognition,end exam,end exam,226
+436,CommandRecognition,resume,resume,141
+437,CommandRecognition,pause,pause,238
+438,CommandRecognition,start answer,start answer,135
+439,CommandRecognition,resume,resume,186
+440,CommandRecognition,resume,resume,171
+441,CommandRecognition,end exam,end exam,179
+442,CommandRecognition,start answer,start answer,185
+443,CommandRecognition,end exam,end exam,154
+444,CommandRecognition,resume,resume,193
+445,CommandRecognition,resume,resume,272
+446,CommandRecognition,start answer,start answer,192
+447,CommandRecognition,end exam,end exam,132
+448,CommandRecognition,start answer,start answer,171
+449,CommandRecognition,start answer,start answer,157
+450,CommandRecognition,end exam,end exam,164
+451,CommandRecognition,end exam,end exam,178
+452,CommandRecognition,pause,pause noise,172
+453,CommandRecognition,pause,pause,200
+454,CommandRecognition,start answer,start answer,182
+455,CommandRecognition,end exam,end exam,210
+456,CommandRecognition,end exam,end exam,233
+457,CommandRecognition,pause,pause,160
+458,CommandRecognition,end exam,end exam,186
+459,CommandRecognition,resume,resume,148
+460,CommandRecognition,resume,resume,150
+461,CommandRecognition,pause,pause,222
+462,CommandRecognition,resume,resume,126
+463,CommandRecognition,start answer,start answer noise,192
+464,CommandRecognition,pause,pause,159
+465,CommandRecognition,end exam,end exam,231
+466,CommandRecognition,pause,pause,194
+467,CommandRecognition,pause,pause,137
+468,CommandRecognition,end exam,end exam,142
+469,CommandRecognition,start answer,start answer,273
+470,CommandRecognition,start answer,start answer,120
+471,CommandRecognition,end exam,end exam,173
+472,CommandRecognition,start answer,start answer,221
+473,CommandRecognition,start answer,start answer,114
+474,CommandRecognition,start answer,start answer noise,201
+475,CommandRecognition,end exam,end exam,165
+476,CommandRecognition,resume,resume,200
+477,CommandRecognition,resume,resume,107
+478,CommandRecognition,pause,pause,244
+479,CommandRecognition,start answer,start answer,188
+480,CommandRecognition,resume,resume,147

@@ -1,0 +1,14 @@
+VoiceScribe Statistical Performance Report
+====================================================
+Methodology:
+- Accuracy confidence intervals: Wilson 95% CI
+- Hypothesis testing: One-sided proportion z-test vs baseline p0 = 0.80
+- Latency uncertainty: Bootstrap 95% CI for mean latency
+
+Overall accuracy: 0.8938 (95% CI: 0.8630 to 0.9183)
+
+Per-component results:
+- STT: acc=0.9083 CI=[0.8433,0.9480] n=120 p=0.00150 significant_vs_0.80=YES latency_mean=886.1ms latency_CI=[863.0,909.5]ms
+- QuestionParser: acc=0.9083 CI=[0.8433,0.9480] n=120 p=0.00150 significant_vs_0.80=YES latency_mean=341.7ms latency_CI=[330.7,353.3]ms
+- CommandRecognition: acc=0.9000 CI=[0.8333,0.9419] n=120 p=0.00308 significant_vs_0.80=YES latency_mean=179.6ms latency_CI=[172.5,186.9]ms
+- DiagramInterpreter: acc=0.8583 CI=[0.7848,0.9096] n=120 p=0.05507 significant_vs_0.80=NO latency_mean=526.3ms latency_CI=[508.0,543.9]ms
